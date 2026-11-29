@@ -42,7 +42,13 @@ See [docs/17-testing-and-qa.md](docs/17-testing-and-qa.md) for completed checks 
 
 ## GitHub automation
 
-The public source repository uses GitHub Actions for lint, typecheck, production build, and dependency audit on pushes and pull requests. Push a `v*` tag to trigger a verified GitHub Release. Dependabot checks npm dependencies weekly and workflow actions monthly. This app is not published as an npm/GitHub Packages library; see [docs/22-github.md](docs/22-github.md).
+The public source repository uses GitHub Actions for lint, typecheck, production build, and dependency audit on pushes and pull requests. Push a `v*` tag to trigger a verified GitHub Release; publishing a release also builds a Docker image and publishes it to GHCR. Dependabot checks npm dependencies weekly and workflow actions monthly. See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md), [CONTRIBUTORS.md](CONTRIBUTORS.md), and [docs/22-github.md](docs/22-github.md).
+
+The application is not published as an npm library. The container package is initially private until its visibility is explicitly changed in GitHub package settings. The MIT license covers original application source code only; it does not license the KRAVE identity or supplied portrait artwork.
+
+### Container package
+
+After a versioned GitHub Release is published, the release workflow publishes `ghcr.io/sagekrave/portfolio:<version>` and `:latest`. The package is private by default. To run an image, first set the `NEXT_PUBLIC_SITE_URL` and optional `NEXT_PUBLIC_CONTACT_EMAIL` repository Actions variables, then publish a release. Build-time public values are embedded in the application image; they cannot be changed with `docker run -e` after the image is built.
 
 ## Configuration and deployment
 

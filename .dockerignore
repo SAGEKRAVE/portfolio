@@ -1,0 +1,23 @@
+node_modules
+.next
+.git
+.github
+docs
+prompts
+reference
+README.md
+CONTRIBUTING.md
+CODE_OF_CONDUCT.md
+CONTRIBUTORS.md
+SECURITY.md
+LICENSE
+.env*
+!.env.example
+reference/client-information
+reference/original-assets
+Assets from my side
+Infos from my side
+Prompts from my side
+tools/cloudflared.exe
+coverage
+*.tsbuildinfo

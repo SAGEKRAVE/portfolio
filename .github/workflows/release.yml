@@ -14,9 +14,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
@@ -24,7 +24,13 @@ jobs:
         run: npm ci
       - name: Verify release build
         run: npm run lint && npm run typecheck && npm run build
-      - name: Create GitHub release
-        uses: softprops/action-gh-release@v2
+      - name: Create major rebuild release notes
+        if: github.ref_name == 'v0.2.0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release create "$GITHUB_REF_NAME" --title "KRAVE Portfolio $GITHUB_REF_NAME — Major rebuild" --notes-file .github/release-notes/v0.2.0.md
+      - name: Create GitHub release with generated notes
+        if: github.ref_name != 'v0.2.0'
+        uses: softprops/action-gh-release@v3
         with:
           generate_release_notes: true

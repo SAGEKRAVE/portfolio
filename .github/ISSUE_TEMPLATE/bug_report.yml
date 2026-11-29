@@ -1,0 +1,22 @@
+name: Bug report
+description: Report a reproducible site or tooling problem.
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the problem and the result you expected.
+    validations:
+      required: true
+  - type: input
+    id: route
+    attributes:
+      label: Page or command
+      placeholder: /projects or npm run build
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
