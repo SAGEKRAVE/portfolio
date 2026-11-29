@@ -1,0 +1,20 @@
+# KRAVE
+
+> KRAVE is a personal portfolio about applied IT, software, computer systems, and practical technology.
+
+The site describes learning, practical experimentation, and project work. Project stages are stated on each project page. Concepts are not presented as finished products.
+
+## Pages
+
+- [Home](/): Introduction and selected work.
+- [About](/about): Learning approach and background.
+- [Projects](/projects): Project list and explicit project status.
+- [Focus](/skills): Experience categories and current learning areas.
+- [Background](/background): Qualified education and technical context.
+- [Experience](/experience): Practical experience and qualifications.
+- [Interests](/interests): Technology and creative interests.
+- [Contact](/contact): Current contact-channel status.
+
+## Accuracy notes
+
+KRAVE is the public brand name used here. Current academic placement, formal employment history, language proficiency, and direct public professional profile URLs were not confirmed in the source materials and are not claimed by this site. The Contact page has no submission form or configured message-delivery service.

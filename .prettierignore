@@ -1,0 +1,9 @@
+node_modules/
+.next/
+public/
+reference/client-information/
+reference/original-assets/
+prompts/source/
+package-lock.json
+next-env.d.ts
+*.tsbuildinfo

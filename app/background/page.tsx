@@ -1,0 +1,10 @@
+import { CtaPanel } from "@/components/sections/cta-panel";
+import { pageMetadata } from "@/config/metadata";
+export const metadata = pageMetadata("Background", "Qualified academic and technical background for KRAVE, with uncertain current status clearly identified.", "/background");
+const steps = [
+  ["Practical beginnings", "Hands-on interest in computers, hardware, configuration, and everyday technology has shaped a practical way of learning."],
+  ["Applied learning", "Personal experiments across Windows, self-hosting, networking concepts, local AI tools, and browser-based utilities have helped connect ideas to actual systems."],
+  ["Formal direction", "The profile materials describe Russian preparatory study and different later academic plans. Current enrollment and the final program are not consistently confirmed, so this portfolio does not claim a current university placement."],
+  ["What comes next", "Build stronger programming foundations, complete useful projects, and develop the practice needed for a future in software engineering."],
+];
+export default function BackgroundPage() { return <><section className="page-intro wrap"><div className="breadcrumb">KRAVE <b>/</b> BACKGROUND</div><div className="intro-columns"><h1>A path shaped by <em>curiosity and practice.</em></h1><p>Personal, academic, and technical development—described carefully where records differ or details may have changed.</p></div></section><section className="section wrap background-list">{steps.map(([title, text], i)=><article className="background-item" key={title}><span className="eyebrow accent">0{i+1}</span><div><h2>{title}</h2><p>{text}</p></div></article>)}</section><section className="section wrap"><div className="info-card"><span className="eyebrow accent">DOCUMENTED TRAINING</span><h2>Preparatory study in Kaliningrad</h2><p>The profile records completion of a preparatory faculty program at Kaliningrad State Technical University in 2026. Specific program progression and subsequent enrollment details conflict between source documents and are not presented as current qualifications here.</p></div></section><CtaPanel /></>; }
