@@ -2,7 +2,7 @@
 
 This repository is not flagged as a GitHub fork. It began from a generated Next.js starter, then replaced the starter experience with the KRAVE portfolio, route/content system, design, documentation, and operations. The v0.2.0 release notes describe that large change explicitly.
 
-Pushing a `v*` tag runs lint, typecheck, and production build before creating a GitHub Release. Publishing a release triggers the GHCR workflow, which builds from `Dockerfile`, adds OCI provenance and an SBOM, and tags the image with the release tag and `latest`.
+Pushing a `v*` tag runs lint, typecheck, and production build before creating a GitHub Release. The same tag push starts the GHCR workflow, which builds from `Dockerfile`, adds OCI provenance and an SBOM, and tags the image with the release tag and `latest`. The container workflow can also be started manually from GitHub Actions.
 
 The image is `ghcr.io/sagekrave/portfolio`. GitHub initially makes newly published packages private. The owner can change visibility in the package settings; making a package public is effectively irreversible, so this project does not change visibility automatically. The application is not an npm library, so no npm package is published.
 
